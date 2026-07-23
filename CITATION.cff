@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "Approximate Anticliques in Operator Systems"
+type: software
+authors:
+  - family-names: "Poludas"
+    given-names: "Harshitha"
+email: "hpoludas@gmail.com"
+repository-code: "https://github.com/harshithapoludas/qramsey"
+license: "MIT"
